@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>STRIDE — Колекція</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <strong>STRIDE</strong>
+      <nav><a href="#list">Колекція</a><a href="#about">Про демо</a></nav>
+      <button class="cta" onclick="basket()">
+        Кошик　(<span id="count">0</span>)
+      </button>
+    </header>
+    <main>
+      <section class="hero">
+        <img src="0.jpg" alt="Червоні кросівки" />
+        <div class="copy">
+          <small>STRIDE ®　 /　 DROP 01</small>
+          <h1>ЗАДАЙ<br />СВІЙ ТЕМП.</h1>
+          <a class="cta" href="#list">До колекції　↘</a>
+        </div>
+      </section>
+      <section id="list">
+        <div class="bar">
+          <h2>Колекція</h2>
+          <div class="tabs" id="filters"></div>
+        </div>
+        <div class="grid"></div>
+      </section>
+    </main>
+    <footer id="about">
+      <b>STRIDE　/　Демо</b>
+      <p>
+        Дані зберігаються у вашому браузері. Реальні замовлення та платежі не
+        проводяться.
+      </p>
+      <a href="#">Нагору ↑</a>
+    </footer>
+    <dialog aria-labelledby="title">
+      <div class="row">
+        <h2 id="title"></h2>
+        <button
+          aria-label="Закрити"
+          class="close"
+          onclick="this.closest('dialog').close()"
+        >
+          ×
+        </button>
+      </div>
+      <div id="panel"></div>
+    </dialog>
+  </body>
+</html>
